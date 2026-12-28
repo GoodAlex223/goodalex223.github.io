@@ -190,7 +190,7 @@ All icons are inline SVG for:
 | External link | Demo/live site links |
 | Play (polygon) | Wokwi simulation links |
 | Lock | Private repository indicator |
-| Email, LinkedIn, Telegram | Contact links |
+| Email, Telegram | Contact links |
 
 ---
 

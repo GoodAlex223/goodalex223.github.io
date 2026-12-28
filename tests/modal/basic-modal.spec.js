@@ -76,7 +76,7 @@ test.describe("Basic Modal", () => {
     await mp.expectHighlightsCount(6);
     await mp.expectTechPillsCount(9);
     await mp.expectScreenshotsCount(0);
-    await mp.expectLinksCount(2); // GitHub + Demo
+    await mp.expectLinksCount(1); // Demo only (source repo is private)
   });
 
   test("displays correct content for svg-processor", async () => {

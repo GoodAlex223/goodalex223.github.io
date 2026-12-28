@@ -4,28 +4,28 @@ import { test, expect } from "@playwright/test";
 
 const EXPECTED = {
   og: {
-    title: "Alexey Minakov | Software Developer - Backend, IoT & Web",
+    title: "Oleksii Minakov | Python Developer · AI-assisted development with Claude Code",
     description:
-      "Backend systems, IoT solutions, and web apps built with Python, Arduino, and TypeScript. Explore real-world projects from a developer open to new roles.",
+      "Python Developer Oleksii Minakov: AI-assisted development with Claude Code. A Telegram recommendation bot, an online store, and firmware for workshop machines.",
     type: "website",
     url: "https://goodalex223.github.io",
     image: "https://goodalex223.github.io/og-image.png",
     imageWidth: "1200",
     imageHeight: "630",
-    imageAlt: "Alexey Minakov - Software Developer",
+    imageAlt: "Oleksii Minakov - Python Developer",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alexey Minakov | Software Developer - Backend, IoT & Web",
+    title: "Oleksii Minakov | Python Developer · AI-assisted development with Claude Code",
     description:
-      "Backend systems, IoT solutions, and web apps built with Python, Arduino, and TypeScript. Explore real-world projects from a developer open to new roles.",
+      "Python Developer Oleksii Minakov: AI-assisted development with Claude Code. A Telegram recommendation bot, an online store, and firmware for workshop machines.",
     image: "https://goodalex223.github.io/og-image.png",
-    imageAlt: "Alexey Minakov - Software Developer",
+    imageAlt: "Oleksii Minakov - Python Developer",
   },
   seo: {
-    title: "Alexey Minakov | Software Developer",
+    title: "Oleksii Minakov | Python Developer",
     description:
-      "Software developer Alexey Minakov — backend systems, IoT/hardware, and web projects built with Python, Arduino, and TypeScript. Available for new opportunities.",
+      "Python Developer Oleksii Minakov: AI-assisted development with Claude Code. A Telegram recommendation bot, an online store, and firmware for workshop machines.",
     canonical: "https://goodalex223.github.io",
   },
   jsonLd: {
@@ -33,15 +33,14 @@ const EXPECTED = {
     person: {
       type: "Person",
       id: "https://goodalex223.github.io/#person",
-      name: "Alexey Minakov",
-      jobTitle: "Software Developer",
+      name: "Oleksii Minakov",
+      jobTitle: "Python Developer",
       url: "https://goodalex223.github.io",
       email: "alexminak32@gmail.com",
       description:
-        "Software developer specializing in Python backend systems, Arduino-based IoT solutions, and TypeScript web applications. Open to new opportunities.",
+        "Python Developer Oleksii Minakov: AI-assisted development with Claude Code. A Telegram recommendation bot, an online store, and firmware for workshop machines.",
       sameAs: [
         "https://github.com/GoodAlex223",
-        "https://www.linkedin.com/in/alexey-minakov-302457168",
         "https://t.me/GoodAlex223",
         "https://wokwi.com/makers/goodalex223",
       ],
@@ -61,7 +60,7 @@ const EXPECTED = {
     website: {
       type: "WebSite",
       id: "https://goodalex223.github.io/#website",
-      name: "Alexey Minakov | Software Developer",
+      name: "Oleksii Minakov | Python Developer",
       url: "https://goodalex223.github.io",
       authorId: "https://goodalex223.github.io/#person",
     },
@@ -252,7 +251,7 @@ test.describe("SEO Meta Tags", () => {
         expect(person.description).toBe(EXPECTED.jsonLd.person.description);
       });
 
-      test("sameAs contains all 4 profile URLs", async ({ page }) => {
+      test("sameAs contains all 3 profile URLs", async ({ page }) => {
         const graph = (await getGraph(page))["@graph"];
         const person = graph.find((n) => n["@type"] === "Person");
         expect(person.sameAs).toEqual(EXPECTED.jsonLd.person.sameAs);

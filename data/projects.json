@@ -84,7 +84,7 @@
     ],
     "tech": ["Electron", "JavaScript", "ML", "Node.js"],
     "links": {
-      "github": "https://github.com/GoodAlex223/media-viewer"
+      "github": "https://github.com/GoodAlex223/media-viewer-public"
     },
     "screenshots": [
       {
@@ -167,7 +167,6 @@
     ],
     "tech": ["TypeScript", "Next.js", "React", "PostgreSQL", "Stripe", "Docker", "Vercel", "Tailwind CSS", "Prisma"],
     "links": {
-      "github": "https://github.com/GoodAlex223/dropshipping-test",
       "demo": "https://dropshipping-test.vercel.app"
     },
     "screenshots": [],

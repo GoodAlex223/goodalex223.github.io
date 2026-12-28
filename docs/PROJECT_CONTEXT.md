@@ -58,13 +58,13 @@ Decisions, patterns, and context for the portfolio project.
 
 ---
 
-### 2026-01-20: Position Title
+### 2026-12-28: Name and Position Title
 
-**Decision**: "Software Developer" instead of "Junior Developer"
+**Decision**: The site says "Oleksii Minakov" and "Python Developer · AI-assisted development with Claude Code". This replaces the generic developer title chosen on 2026-01-20 over "Junior Developer".
 
-**Context**: User has real production experience (Telegram bot with PostgreSQL, Redis, Docker, hexagonal architecture) plus hardware/IoT projects deployed on real machinery.
+**Context**: The resume and the GitHub profile already use this name and headline.
 
-**Rationale**: "Junior" undersells actual capabilities. "Software Developer" is accurate and professional.
+**Rationale**: One name and one headline everywhere. Say how the work is done (Claude Code implements, the owner sets the goals and the checks) instead of leaving the reader to guess. The LinkedIn link is off the site until that profile carries the new name (see BACKLOG.md).
 
 ---
 

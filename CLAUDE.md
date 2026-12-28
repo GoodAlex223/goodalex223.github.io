@@ -4,7 +4,7 @@ This file provides guidance to Claude Code when working with code in this reposi
 
 ## Overview
 
-**Personal Portfolio Website** for Alexey Minakov — a static site showcasing software development projects.
+**Personal Portfolio Website** for Oleksii Minakov — a static site showcasing software development projects.
 
 - **Live Site**: [goodalex223.github.io](https://goodalex223.github.io)
 - **Tech Stack**: HTML5, CSS3 (Custom Properties, Grid, Flexbox), ES6+
