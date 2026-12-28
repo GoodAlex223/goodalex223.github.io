@@ -2,7 +2,7 @@
 
 Project-specific configuration for the portfolio website.
 
-**Last Updated**: 2026-02-05
+**Last Updated**: 2026-12-28
 
 ---
 
@@ -154,7 +154,6 @@ Fonts are self-hosted in `fonts/` directory (no external CDN):
 | Service | Purpose | Used In |
 |---------|---------|---------|
 | GitHub | Project repositories, profile | Project cards, contact |
-| LinkedIn | Professional profile | Contact section |
 | Telegram | Contact channel | Contact section |
 | Wokwi | Arduino simulations, maker profile | Project cards, contact |
 | Vercel | Live demo hosting | Project cards |
@@ -268,7 +267,7 @@ GitHub Actions workflow (`.github/workflows/deploy.yml`) — two-job pipeline:
 
 | Role | Contact |
 |------|---------|
-| Maintainer | Alexey Minakov (@GoodAlex223) |
+| Maintainer | Oleksii Minakov (@GoodAlex223) |
 
 ---
 

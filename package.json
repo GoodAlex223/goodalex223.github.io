@@ -2,7 +2,7 @@
   "name": "goodalex223-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Personal portfolio website for Alexey Minakov",
+  "description": "Personal portfolio website for Oleksii Minakov",
   "scripts": {
     "build": "node scripts/update-sitemap.js && npm run build:css && node scripts/hash-assets.js --unhash && npm run inline:css && npm run hash:assets && node scripts/report-sizes.js",
     "build:css": "postcss css/main.css --output dist/style.css --env production",

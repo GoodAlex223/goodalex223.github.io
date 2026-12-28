@@ -1,4 +1,4 @@
-# Alexey Minakov - Portfolio
+# Oleksii Minakov - Portfolio
 
 Personal portfolio website showcasing software development projects across backend, IoT, and web technologies.
 
@@ -150,5 +150,4 @@ MIT License
 
 - **Email**: alexminak32@gmail.com
 - **GitHub**: [GoodAlex223](https://github.com/GoodAlex223)
-- **LinkedIn**: [Alexey Minakov](https://www.linkedin.com/in/alexey-minakov-302457168)
 - **Telegram**: [@GoodAlex223](https://t.me/GoodAlex223)

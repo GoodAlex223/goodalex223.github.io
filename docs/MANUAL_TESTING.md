@@ -57,7 +57,6 @@ Manual testing checklist for the portfolio website.
 - [ ] Vercel demo link works
 - [ ] Frontend Mentor profile link works
 - [ ] Email link opens mail client
-- [ ] LinkedIn profile link works
 - [ ] Telegram link works
 - [ ] Footer GitHub link works
 
