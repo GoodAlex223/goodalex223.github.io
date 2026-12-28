@@ -227,6 +227,10 @@ concept; the weekly-planning prompt selected on priority + domain only).
 
 ## 🟡 Operational & Observation Items
 
+### From PR #79 CI run (2026-12-28)
+
+- [ ] **Upgrade Playwright, then put the `test` job back on `ubuntu-latest`** — `ubuntu-latest` is Ubuntu 26.04 now and Playwright 1.58.2 has no browsers for it, so `playwright install --with-deps` failed before any test ran; the job is pinned to `ubuntu-24.04` in `.github/workflows/deploy.yml` until then
+
 ### From CI Deadline & Docs (2026-05-10)
 **Origin**: docs/archive/plans/2026-05-09_ci-deadline-docs.md
 
