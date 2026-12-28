@@ -1,7 +1,7 @@
 # Site name, headline and intro
 
 **Created**: 2026-12-28
-**Status**: Complete (live check follows the merge)
+**Status**: Complete (merged in PR #79 as `ce3e7bd`; live and checked 2026-12-28)
 **Priority**: High
 **Source**: owner's brief 1 of 2 (2026-12-27); the texts in it are approved word for word
 
@@ -40,6 +40,11 @@ profile do. The LinkedIn link is off the site until that profile is ready.
   failure is in the project modal under reduced motion (`scrollable-region-focusable`). Repeating that file on WebKit gave
   127 passed, 1 failed, on a different project. This change does not touch the modal, and the built CSS and JS are
   unchanged. CI retries a failed test twice.
+- PR #79: the first CI run failed before any test ran, because Playwright 1.58.2 can't install its browsers on the new
+  `ubuntu-latest`. With the owner's approval the `test` job is pinned to `ubuntu-24.04`; the next run passed, with one WebKit
+  test passing only on its third try (see below).
+- Merged as `ce3e7bd` and deployed. The live page has the new texts and picture. LinkedIn's and Telegram's saved previews
+  were refreshed by the owner; Telegram needed the picture's own link sent to @WebpageBot (now in `docs/SEO_TESTING.md`).
 
 ## Future Improvements
 
@@ -48,3 +53,5 @@ profile do. The LinkedIn link is off the site until that profile is ready.
 - No script renders `og-image.png` from `og-image.svg`; it was done by hand with Playwright.
 - WebKit, modal axe scan, reduced motion: fails now and then with `scrollable-region-focusable` (2 different projects on
   2026-12-28, at 2 workers). Not checked against the old version of the site.
+- WebKit, `tests/modal/basic-modal.spec.js:104`: a click on a card's GitHub link sometimes opened the pop-up in CI. Not checked
+  in a real Safari.

@@ -65,6 +65,8 @@ Test URL: `https://www.opengraph.xyz/url/https%3A%2F%2Fgoodalex223.github.io`
   - Clears Facebook's OG cache and shows authoritative preview
 - [ ] **LinkedIn Post Inspector** — https://www.linkedin.com/post-inspector/
   - Clears LinkedIn's OG cache
+- [ ] **Telegram @WebpageBot** — https://t.me/WebpageBot
+  - Refreshes Telegram's saved preview. After an `og-image.png` change, send the picture's own link first (`https://goodalex223.github.io/og-image.png`), then the site link; on 2026-12-28 the site link alone updated the text but kept the old picture
 
 ## 4. Structured Data Validation
 

@@ -11,7 +11,7 @@ Completed tasks for the portfolio project.
 ### Name, headline and intro
 
 **Plan**: [docs/archive/plans/2026-12-28_name-and-headline.md](../archive/plans/2026-12-28_name-and-headline.md)
-**PR**: [#79](https://github.com/GoodAlex223/goodalex223.github.io/pull/79)
+**PR**: [#79](https://github.com/GoodAlex223/goodalex223.github.io/pull/79) — **MERGED** `ce3e7bd` (2026-12-28)
 **Summary**: The site now says "Oleksii Minakov, Python Developer · AI-assisted development with Claude Code", as the resume and the GitHub profile do. Brief 1 of 2; the project cards, skills and resume download are brief 2.
 **Key Changes**:
 - `index.html`, `404.html`, `site.webmanifest`: name, headline, tagline, About, page title, share tags and JSON-LD; expected values in `tests/seo/meta-tags.spec.js` changed first
@@ -19,7 +19,8 @@ Completed tasks for the portfolio project.
 - LinkedIn link off the site and out of the docs until the profile is ready (BACKLOG 🔵 has the return item)
 - Two dead links that failed `check-links` and so blocked every deploy: the dropshipping source link is removed (private repo), Media Viewer points at `media-viewer-public`
 - `.github/workflows/deploy.yml`: `test` job pinned to `ubuntu-24.04`, because Playwright 1.58.2 cannot install its browsers on the new `ubuntu-latest`
-**Task-completion EXTRACT**: 1 new 🔵 (LinkedIn back), 1 new 🟡 (Playwright upgrade), 3 new 🟤 (old wording outside the brief; no render script for the share picture; WebKit modal axe flake)
+**Verification**: `main` run `52282886056` passed all 6 jobs including `deploy`; the live page, share picture and `projects.json` were checked at desktop and phone width. The owner refreshed the LinkedIn and Telegram previews (both show the new name and picture) and asked Google to index the page again
+**Task-completion EXTRACT**: 1 new 🔵 (LinkedIn back), 1 new 🟡 (Playwright upgrade), 4 new 🟤 (old wording outside the brief; no render script for the share picture; WebKit modal axe flake; WebKit card-link flake)
 
 ---
 
