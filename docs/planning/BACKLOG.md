@@ -2,7 +2,7 @@
 
 Future ideas and improvements for the portfolio.
 
-**Last Updated**: 2026-06-20 (PR #78 merged — origin item reconciled + 1 code-review follow-up)
+**Last Updated**: 2026-12-28 (LinkedIn link taken off the site — return item added)
 
 **Active tasks**: See [TODO.md](TODO.md)
 **Completed work**: See [DONE.md](DONE.md)
@@ -62,6 +62,11 @@ concept; the weekly-planning prompt selected on priority + domain only).
 ---
 
 ## 🔵 User-Flagged Ideas
+
+### From the name and headline change (2026-12-28)
+**Origin**: docs/archive/plans/2026-12-28_name-and-headline.md
+
+- [ ] **Bring the LinkedIn link back** — taken off on 2026-12-28 because the profile is not ready yet. When it is (new name, filled in, new address if it changes): add it to the contact links in `index.html` (after GitHub, keep the 50 ms `data-animate-delay` steps), to `sameAs` in the JSON-LD and in `tests/seo/meta-tags.spec.js`, and to `README.md`, `PROJECT.md`, `docs/ARCHITECTURE.md`, `docs/MANUAL_TESTING.md`
 
 ### From CONTENT-004: Update Project Information (2026-03-25)
 **Origin**: docs/archive/plans/2026-03-24_content-004-update-project-info.md
@@ -274,6 +279,13 @@ concept; the weekly-planning prompt selected on priority + domain only).
 ---
 
 ## 🟤 Auto-Generated Tech Debt
+
+### From the name and headline change (2026-12-28)
+**Origin**: docs/archive/plans/2026-12-28_name-and-headline.md
+
+- [ ] **Old wording left outside the brief** — `site.webmanifest` `short_name` is still "AM Portfolio" (the old initials), and the contact section in `index.html` still says "Open to opportunities and collaborations." while About says "Open to work"; both need the owner's wording
+- [ ] **Script to render `og-image.png`** — nothing in `scripts/` turns `og-image.svg` into the PNG; it was rendered by hand with Playwright and `fonts/inter-latin.woff2`, so the next text change needs the same manual step
+- [ ] **WebKit: modal axe scan under reduced motion fails now and then** — `tests/modal/axe-scan.spec.js:73` reported `scrollable-region-focusable` on `.project-modal__dialog` twice on 2026-12-28 (rule-indicators, then rating-bot; 1 of 128 in the repeat run, 2 workers on Windows); not checked against the older version of the site
 
 ### From deploy.yml PR Trigger Group D (2026-06-20)
 **Origin**: docs/archive/plans/2026-06-20_deploy-pr-trigger.md
